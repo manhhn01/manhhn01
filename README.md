@@ -9,45 +9,45 @@
 🕑︎ Time Zone: Asia/Ho_Chi_Minh
 
 💬 Programming Languages: 
-Markdown                 16 hrs 7 mins       █████████░░░░░░░░░░░░░░░░   35.37 % 
-Other                    6 hrs 15 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.72 % 
-Text                     4 hrs 53 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.73 % 
-TypeScript               4 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.04 % 
-HTML                     4 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.35 % 
+Markdown                 12 hrs 49 mins      █████████░░░░░░░░░░░░░░░░   34.61 % 
+TypeScript               4 hrs 33 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.28 % 
+Text                     4 hrs 31 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.23 % 
+HTML                     3 hrs 21 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.08 % 
+Other                    2 hrs 51 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.71 % 
 
 🔥 Editors: 
-Claude Code              42 hrs 31 mins      ███████████████████████░░   93.29 % 
-Neovim                   2 hrs 50 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.25 % 
-OpenCode                 12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.46 % 
+Claude Code              35 hrs 22 mins      ████████████████████████░   95.50 % 
+Neovim                   1 hr 27 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.93 % 
+OpenCode                 12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
 
 💻 Operating System: 
-Linux                    45 hrs 35 mins      █████████████████████████   100.00 % 
+Linux                    37 hrs 2 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 44 hrs 55 mins (98.55%)
+⏱ AI Coding Time: 36 hrs 45 mins (99.23%)
 
-✍️ 30,307 lines written by AI, 95 lines written by hand (99.69% AI-written)
+✍️ 29,675 lines written by AI, 11 lines written by hand (99.96% AI-written)
 
-🔤 25,728,101 Input Tokens, 5,884,732 Output Tokens
+🔤 23,624,472 Input Tokens, 5,647,624 Output Tokens
 
-💵 $511.71 Estimated AI Cost This Week
+💵 $498.76 Estimated AI Cost This Week
 
-🧠 73 AI Sessions, 758 AI Prompts
+🧠 59 AI Sessions, 669 AI Prompts
 
-Opus                     21,259 lines        █████████████████░░░░░░░░   69.36 % 
-Sonnet                   6,279 lines         █████░░░░░░░░░░░░░░░░░░░░   20.48 % 
-Fable                    3,114 lines         ███░░░░░░░░░░░░░░░░░░░░░░   10.16 % 
+Opus                     20,646 lines        █████████████████░░░░░░░░   68.73 % 
+Sonnet                   6,279 lines         █████░░░░░░░░░░░░░░░░░░░░   20.90 % 
+Fable                    3,114 lines         ███░░░░░░░░░░░░░░░░░░░░░░   10.37 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.69% of written lines came from AI
-📚 Verbose Prompter — average 1,718 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
-🚀 High AI Trust — 0.35% of changed lines were hand-edited
+🤖 AI-Driven — 99.96% of written lines came from AI
+📚 Verbose Prompter — average 1,817 characters per prompt
+🔁 Iterative Prompter — average 11 prompts per session
+🚀 High AI Trust — 0.07% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -63,5 +63,5 @@ C                        1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 05/12/2026 05:06:19 UTC
+ Last Updated on 06/12/2026 04:46:22 UTC
 <!--END_SECTION:waka-->
