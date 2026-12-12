@@ -1,7 +1,7 @@
 ### Hi, I'm Manh 👋
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-838%20hrs%2021%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-838%20hrs%2034%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -9,43 +9,43 @@
 🕑︎ Time Zone: Asia/Ho_Chi_Minh
 
 💬 Programming Languages: 
-Markdown                 17 hrs 6 mins       ███████░░░░░░░░░░░░░░░░░░   28.78 % 
-HTML                     9 hrs               ████░░░░░░░░░░░░░░░░░░░░░   15.15 % 
-TypeScript               7 hrs 59 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.45 % 
-Go                       7 hrs 35 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.76 % 
-Other                    6 hrs 57 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.72 % 
+Markdown                 14 hrs 1 min        ███████░░░░░░░░░░░░░░░░░░   28.08 % 
+Go                       7 hrs 26 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.88 % 
+Other                    6 hrs 40 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.38 % 
+HTML                     6 hrs 22 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.77 % 
+TypeScript               6 hrs 7 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.25 % 
 
 🔥 Editors: 
-Claude Code              56 hrs 19 mins      ████████████████████████░   94.77 % 
-Neovim                   3 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.23 % 
+Claude Code              46 hrs 47 mins      ███████████████████████░░   93.69 % 
+Neovim                   3 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.30 % 
 Unknown Editor           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 💻 Operating System: 
-Linux                    59 hrs 26 mins      █████████████████████████   100.00 % 
+Linux                    49 hrs 57 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 59 hrs 18 mins (99.79%)
+⏱ AI Coding Time: 49 hrs 53 mins (99.87%)
 
-✍️ 22,018 lines written by AI, 6 lines written by hand (99.97% AI-written)
+✍️ 18,368 lines written by AI, 6 lines written by hand (99.97% AI-written)
 
-🔤 42,385,059 Input Tokens, 6,455,595 Output Tokens
+🔤 37,184,718 Input Tokens, 5,586,326 Output Tokens
 
-💵 $538.40 Estimated AI Cost This Week
+💵 $450.68 Estimated AI Cost This Week
 
-🧠 132 AI Sessions, 720 AI Prompts
+🧠 119 AI Sessions, 620 AI Prompts
 
-Sonnet                   11,862 lines        █████████████░░░░░░░░░░░░   50.10 % 
-Opus                     11,817 lines        ████████████░░░░░░░░░░░░░   49.90 % 
+Sonnet                   10,789 lines        ██████████████░░░░░░░░░░░   56.05 % 
+Opus                     8,461 lines         ███████████░░░░░░░░░░░░░░   43.95 % 
 Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.97% of written lines came from AI
-📚 Verbose Prompter — average 2,137 characters per prompt
+📚 Verbose Prompter — average 2,085 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 0.03% of changed lines were hand-edited
 ```
@@ -53,15 +53,15 @@ Gemini                   0 lines             ░░░░░░░░░░░�
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               32 repos            ██████████░░░░░░░░░░░░░░░   40.00 % 
-JavaScript               11 repos            ███░░░░░░░░░░░░░░░░░░░░░░   13.75 % 
-Go                       6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.50 % 
-HTML                     5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.25 % 
-HCL                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.25 % 
+TypeScript               33 repos            ██████████░░░░░░░░░░░░░░░   40.74 % 
+JavaScript               11 repos            ███░░░░░░░░░░░░░░░░░░░░░░   13.58 % 
+Go                       6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.41 % 
+HTML                     5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.17 % 
+HCL                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.23 % 
 ```
 
 
 
 
- Last Updated on 11/12/2026 12:43:16 UTC
+ Last Updated on 12/12/2026 12:54:30 UTC
 <!--END_SECTION:waka-->
