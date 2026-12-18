@@ -1,7 +1,7 @@
 ### Hi, I'm Manh 👋
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-851%20hrs%206%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-852%20hrs%2049%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -9,33 +9,33 @@
 🕑︎ Time Zone: Asia/Ho_Chi_Minh
 
 💬 Programming Languages: 
-Other                    9 hrs 36 mins       █████████░░░░░░░░░░░░░░░░   37.96 % 
-Markdown                 4 hrs 3 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.01 % 
-TypeScript               2 hrs 57 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.68 % 
-Bash                     2 hrs 38 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.41 % 
-YAML                     1 hr 10 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.67 % 
+Other                    11 hrs 12 mins      ██████████░░░░░░░░░░░░░░░   41.48 % 
+Markdown                 4 hrs 3 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.99 % 
+TypeScript               2 hrs 57 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.94 % 
+Bash                     2 hrs 38 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.74 % 
+YAML                     1 hr 10 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.37 % 
 
 🔥 Editors: 
-Claude Code              23 hrs 37 mins      ███████████████████████░░   93.35 % 
-Neovim                   1 hr 38 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.48 % 
-Unknown Editor           2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
+Claude Code              25 hrs 21 mins      ███████████████████████░░   93.78 % 
+Neovim                   1 hr 38 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.06 % 
+Unknown Editor           2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
 
 💻 Operating System: 
-Linux                    25 hrs 18 mins      █████████████████████████   100.00 % 
+Linux                    27 hrs 1 min        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 24 hrs 59 mins (98.74%)
+⏱ AI Coding Time: 26 hrs 42 mins (98.82%)
 
 ✍️ 3,752 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 9,234,842 Input Tokens, 1,368,070 Output Tokens
+🔤 9,492,599 Input Tokens, 1,421,319 Output Tokens
 
-💵 $105.36 Estimated AI Cost This Week
+💵 $107.56 Estimated AI Cost This Week
 
-🧠 206 AI Sessions, 516 AI Prompts
+🧠 213 AI Sessions, 559 AI Prompts
 
 Opus                     2,353 lines         ███████████████░░░░░░░░░░   61.40 % 
 Sonnet                   1,477 lines         ██████████░░░░░░░░░░░░░░░   38.54 % 
@@ -45,7 +45,7 @@ Gemini                   0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,001 characters per prompt
+📚 Verbose Prompter — average 1,864 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -63,5 +63,5 @@ C                        2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 17/12/2026 03:53:38 UTC
+ Last Updated on 18/12/2026 03:06:42 UTC
 <!--END_SECTION:waka-->
