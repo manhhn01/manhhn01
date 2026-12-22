@@ -54,15 +54,15 @@ Gemini                   0 lines             ░░░░░░░░░░░�
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               33 repos            ██████████░░░░░░░░░░░░░░░   39.76 % 
-JavaScript               11 repos            ███░░░░░░░░░░░░░░░░░░░░░░   13.25 % 
-Go                       7 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.43 % 
-HTML                     5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.02 % 
-C                        2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.41 % 
+TypeScript               34 repos            ██████████░░░░░░░░░░░░░░░   40.48 % 
+JavaScript               11 repos            ███░░░░░░░░░░░░░░░░░░░░░░   13.10 % 
+Go                       7 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.33 % 
+HTML                     5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.95 % 
+C                        2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.38 % 
 ```
 
 
 
 
- Last Updated on 21/12/2026 03:00:57 UTC
+ Last Updated on 22/12/2026 04:47:48 UTC
 <!--END_SECTION:waka-->
